@@ -1,0 +1,33 @@
+# C++ build artifacts
+bin/
+build/
+lib/
+*.o
+*.so
+*.a
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+*.egg
+
+# RL training artifacts
+python_rl/models/
+python_rl/logs/
+python_rl/checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
